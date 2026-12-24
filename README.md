@@ -89,7 +89,7 @@ Depois atualize no `index.html` o tamanho mostrado nos botões do ZIP (procure p
 ## Equipe
 
 - Coordenação: Prof. Edinilson da Silva Vida (Coordenadoria do Curso Técnico em Desenvolvimento de Sistemas, IFSC – Câmpus Lages)
-- Estudantes extensionistas: Luana da Silva Moraes de Souza e Adeline Nayituriki
+- Estudantes extensionistas do IFSC – Câmpus Lages
 
 ## Licenças
 
